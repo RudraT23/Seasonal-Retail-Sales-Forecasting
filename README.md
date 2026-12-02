@@ -17,7 +17,7 @@ python -m pip install -r requirements.txt
 
 The saved estimator was trained with scikit-learn 1.9.0; the pinned version in `requirements.txt` keeps its joblib artifact compatible.
 
-Ensure the Rossmann source files `data/train.csv` and `data/store.csv` are present. Run notebook Modules 1–5 in order to create the cleaned data, evaluation forecasts, and `models/best_forecaster.pkl`. Then launch the dashboard from the project root:
+Ensure the Rossmann source files `data/train.csv` and `data/store.csv` are present. Run notebook Modules 1–6 in order to create the cleaned data, evaluation forecasts, and `models/best_forecaster.pkl`. Then launch the dashboard from the project root:
 
 ```powershell
 streamlit run app.py
